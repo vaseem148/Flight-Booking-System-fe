@@ -1,0 +1,10 @@
+{
+  "name": "Sama",
+  "short_name": "Sama",
+  "description": "Flights, and the sky you will fly through",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f2c",
+  "theme_color": "#0a0f2c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
